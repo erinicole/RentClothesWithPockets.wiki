@@ -4,61 +4,70 @@
 
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
-|id    | integer | not null, primary key |
-| email | string     |    not null, indexed, unique |
-| password_digest | string    |    not null |
-| session_token | string      |    not null, indexed, unique |
-| first name | string      |     |
-| last name | string      |     |
-| birthday | date      |  not null   |
-| zip code| integer      |     |
-| phone number | integer      |     |
-| height | string      |     |
-| weight | integer      |     |
-| bust size | string      |     |
-| body type | string      |     |
-| primary dress size | integer      |     |
-| backup dress size | integer      |     |
-| typical jean size | integer      |     |
-| bust | string      |     |
-| hips | string      |     |
-| torso | string      |     |
-| ribcage | string      |     |
-| height | string      |     |
-| created_at | datetime     |    not null |
-| updated_at | datetime     |    not null |
+|`id`    | integer | not null, primary key |
+| `email` | string     |    not null, indexed, unique |
+| `password_digest` | string    |    not null |
+| `session_token` | string      |    not null, indexed, unique |
+| `first name` | string      |     |
+| `last name` | string      |     |
+| `birthday` | date      |  not null   |
+| `zip code`| integer      |     |
+| `phone number` | integer      |     |
+| `height` | string      |     |
+| `weight` | integer      |     |
+| `bust size` | string      |     |
+| `body type` | string      |     |
+| `primary dress size` | integer      |     |
+| `backup dress size` | integer      |     |
+| `typical jean size` | integer      |     |
+| `bust` | string      |     |
+| `hips` | string      |     |
+| `torso` | string      |     |
+| `ribcage` | string      |     |
+| `height` | string      |     |
+| `created_at` | datetime     |    not null |
+| `updated_at` | datetime     |    not null |
+  * index on `email, unique: true`
+  * index on `session_token, unique: true`
+  * index on `phone number, unique: true`
+
 
 
 ## products
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
 |id    | integer | not null, primary key |
-| title | string     |    not null|
-| description | string     |    not null|
-| image | image     |    not null|
-| category | string     |    not null|
-| season | string      |  not null   |
-| occasion | string      |  not null   |
-| price | integer      |  not null   |
-| color| string      | not null    |
-| formality | string      |  not null   |
-| weather | string      |   not null  |
-| body type | string      |  not null   |
-| designer | string      |  not null   |
-| sleeves | string      |  not null   |
-| length | string      |    |
+| `title` | string     |    not null|
+| `designer_id` | integer      |  not null   |
+| `description` | string     |    not null|
+| `image` | image     |    not null|
+| `category` | string     |    not null|
+| `season` | string      |  not null   |
+| `occasion` | string      |  not null   |
+| `price` | integer      |  not null   |
+| `color`| string      | not null    |
+| `formality` | string      |  not null   |
+| `weather` | string      |   not null  |
+| `body type` | string      |  not null   |
+| `sleeves` | string      |  not null   |
+| `length` | string      |    |
 | created_at | datetime     |    not null |
 | updated_at | datetime     |    not null |
+* index on `title, unique: true`
+* `designer_id` references `designers`
+
 
 ## rentals/shopping cart
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
 |id    | integer | not null, primary key |
-| customer_id | integer     |    not null|
-| product_id | array     |    not null|
-| start_date | date     |    not null|
-| created_at | datetime     |    not null |
-| updated_at | datetime     |    not null |
+| `customer_id` | integer     |    not null|
+| `product_id` | array     |    not null|
+| `start_date` | date     |    not null|
+| `created_at` | datetime     |    not null |
+| `updated_at` | datetime     |    not null |
+* `customer_id` references `customers`
+* `product_id` references `products`
 
 ## reviews
 |column name	| data type     | details  |
@@ -68,6 +77,7 @@
 | body | string     |    not null|
 | created_at | datetime     |    not null |
 | updated_at | datetime     |    not null |
+* `customer_id` references `customers`
 
 ## likes
 |column name	| data type     | details  |
@@ -77,8 +87,10 @@
 | review_id | integer     |    not null|
 | created_at | datetime     |    not null |
 | updated_at | datetime     |    not null |
+* `customer_id` references `customers`
+* `review_id` references `reviews`
 
-## designer
+## designers
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
 |id    | integer | not null, primary key |
