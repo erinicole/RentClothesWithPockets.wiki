@@ -74,10 +74,12 @@
 | ------------- |:-------------:| -----:|
 |id    | integer | not null, primary key |
 | customer_id | integer     |    not null|
+| product_id | integer     |    not null|
 | body | string     |    not null|
 | created_at | datetime     |    not null |
 | updated_at | datetime     |    not null |
 * `customer_id` references `customers`
+* `product_id` references `products`
 
 ## likes
 |column name	| data type     | details  |
