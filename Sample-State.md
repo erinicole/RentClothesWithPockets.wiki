@@ -1,48 +1,94 @@
 ```js
 {
   entities: {
-    chirps: {
+    customers: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        email: "maya@aa.io",
+        first_name: "Maya",
+        last_name: "Freeman"
+        birthday: "09/05/1980"
+        reviewIds: [3, 8],
+        likesIds: [5,6,7]
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
+        username: "toyin@aa.io",
+        first_name: "Toyin",
+        last_name: "Adeyemi"
+        birthday: "04/19/1970"
+        reviewIds: [2, 4],
+      }
+    },
+    products: {
+      1: {
+        id: 1,
+        title: "little blue dress",
+        designer_id: 78,
+        description: "move over black dress there's a new lbd in town"
+        image: www.url.here,
+        category: [party,  work],
+        season: year-round,
+        occasion: [date, wedding],
+        price: 30,
+        color: blue,
+        formality: formal,
+        weather: warm,
+        body-type: [round, tall, etc],
+        sleeves: none,
+        length: midi,
+      },
+    },
+    rentals/shopping_cart: {
+      1: {
+        id: 1,
+        customer_id: 1,
+        product_id: [21,33,46],
+        start_date: 09/15/2019"
+      }
+    },
+    reviews: {
+      1: {
+        id: 1,
+        product_id: 77
+        body: "love this off the shoulder evening gown",
+        customerId: 1,
+      },
+      2: {
+        id: 1,
+        product_id: 77,
+        body: "jumpsuits are  in",
+        customerId: 1,
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        product_id: 77,
+        body: "the color was different than online but still  nice",
+        customerId:2,
       }
     },
-    users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",
-        authoredChirpIds: [1, 3],        
+    productLikes: {
+      7: {
+        customerId: 1,
+        productId: 77,
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        authoredChirpIds: [2],
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
-      }
-    },
-    chirpLikes: {
-      10: {
-        likerId: 11,
-        chirpId: 1,
+      8: {
+        customerId: 1,
+        productId:58,
       },
-      11: {
-        likerId: 25,
-        chirpId: 1,
+      9: {
+        customerId: 2,
+        productId: 90,
       },
-      12: {
-        likerId: 25,
-        chirpId: 3,
+    }
+    designers: {
+      20: {
+        designer_name: "J Crew"
+      },
+      21: {
+        designer_name: "Isiko Wear"
+      },
+        designer_name: "Ted Baker"
       },
     }
   },
