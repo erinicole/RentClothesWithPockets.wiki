@@ -84,11 +84,11 @@
 | ------------- |:-------------:| -----:|
 |id    | integer | not null, primary key |
 | customer_id | integer     |    not null|
-| review_id | integer     |    not null|
+| product_id | integer     |    not null|
 | created_at | datetime     |    not null |
 | updated_at | datetime     |    not null |
 * `customer_id` references `customers`
-* `review_id` references `reviews`
+* `product_id` references `reviews`
 
 ## designers
 |column name	| data type     | details  |
