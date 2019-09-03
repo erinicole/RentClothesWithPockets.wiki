@@ -1,6 +1,6 @@
 # Database Schema
 
-## users
+## customers
 
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
@@ -33,16 +33,55 @@
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
 |id    | integer | not null, primary key |
+| title | string     |    not null|
+| description | string     |    not null|
+| image | image     |    not null|
 | category | string     |    not null|
 | season | string      |  not null   |
 | occasion | string      |  not null   |
 | price | integer      |  not null   |
-| colors| string      | not null    |
+| color| string      | not null    |
 | formality | string      |  not null   |
 | weather | string      |   not null  |
 | body type | string      |  not null   |
 | designer | string      |  not null   |
 | sleeves | string      |  not null   |
 | length | string      |    |
+| created_at | datetime     |    not null |
+| updated_at | datetime     |    not null |
+
+## rentals/shopping cart
+|column name	| data type     | details  |
+| ------------- |:-------------:| -----:|
+|id    | integer | not null, primary key |
+| customer_id | integer     |    not null|
+| product_id | array     |    not null|
+| start_date | date     |    not null|
+| created_at | datetime     |    not null |
+| updated_at | datetime     |    not null |
+
+## reviews
+|column name	| data type     | details  |
+| ------------- |:-------------:| -----:|
+|id    | integer | not null, primary key |
+| customer_id | integer     |    not null|
+| body | string     |    not null|
+| created_at | datetime     |    not null |
+| updated_at | datetime     |    not null |
+
+## likes
+|column name	| data type     | details  |
+| ------------- |:-------------:| -----:|
+|id    | integer | not null, primary key |
+| customer_id | integer     |    not null|
+| review_id | integer     |    not null|
+| created_at | datetime     |    not null |
+| updated_at | datetime     |    not null |
+
+## designer
+|column name	| data type     | details  |
+| ------------- |:-------------:| -----:|
+|id    | integer | not null, primary key |
+| designer_name | string     |    not null|
 | created_at | datetime     |    not null |
 | updated_at | datetime     |    not null |
