@@ -4,4 +4,6 @@ Welcome to the RenameRunway wiki!
 
 Rename Live (Link later)
 
-  * Unordered sub-list. [I'm an inline-style link](https://www.google.com)
+  * [MVP list](https://github.com/erinicole/RenameRunway/wiki/MVP-List)
+  * [Schema](https://github.com/erinicole/RenameRunway/wiki/Schema)
+  * [Sample State](https://github.com/erinicole/RenameRunway/wiki/Schema)
