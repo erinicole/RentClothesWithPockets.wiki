@@ -5,31 +5,34 @@ RenameRunway, a Rent the Runway clone, is a e-commerce application that allows u
 ### 1. Hosting on Heroku (09/XX/2019)
 
 ### 2. New account creation, login, and guest/demo login (09/XX/2019,X days)
-Users can sign up, sign in, log out
-Users can use a demo login to try the site
-Users can't use certain features without logging in (adding to cart) and previously renting (commenting on items)
+* Users can sign up, sign in, log out
+* Users can use a demo login to try the site
+* Users can't use certain features without logging in (adding to cart), previously renting (commenting on items), and creating like lists
 
 ### 3. Products (09/XX/2019, X days)
-List products by type
-Have a separate designer table
+* Index products by type
+* Have a show page for each product
 
 ### 4. Rentals/Shopping Cart (09/XX/2019, X days)
-Logged in users can add/delete products to shopping cart
-Logged in users can rent items from shopping cart
+* Logged in users can add/delete products to shopping cart
+* Logged in users can rent/check out items from shopping cart
 
 ### 5. Reviews (09/XX/2019, X days)
-Logged in users who have previously rented an item can create reviews
-Logged in users can edit their existing reviews
-Everyone can see reviews
+* Logged in users who have previously rented an item can create reviews
+* Logged in users who have previously rented an item can update reviews
+* Logged in users who have previously rented an item can delete reviews
+* Everyone can see reviews
 
 ### 6. Likes(09/XX/2019, X days)
-Logged in users can create lists of items they want
-Logged in users can alter the lists of items
+* Logged in users can create lists of items they want
+* Logged in users can add or delete itms from the lists of items
+* Logged in users can delete the list of items
+* Logged in users can see the list of items
 
 ### 7. Dashboard and Profile (09/XX/2019, X days)
-Users have a private dashboard of their product preferences
+* Users have a private dashboard of their product preferences (a form)
 
 ### 9. Search Products(09/XX/2019, X days)
-All users can search for products based on product attributes (i.e. size, color, designer, etc.)
+* All users can search for products based on product attributes (i.e. size, color, designer, etc.)
 
 ### 10. Production README (09/XX/2019, X days)
