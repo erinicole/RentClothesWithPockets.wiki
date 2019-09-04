@@ -1,6 +1,6 @@
 # MVP List 
 
-RenameRunway, a Rent the Runway clone, is a e-commerce application that allows users to rent high end fasion at a fraction of the cost of the MSRP while creating a community that allows reviews of each item to be shared amongst subscribers.
+RenameRunway, a Rent the Runway clone, is a e-commerce application that allows users to rent high end fasion at a fraction of the cost of the MSRP while creating a community that allows reviews of each item to be shared amongst subscribers and potential subscribers.
 
 ### 1. Hosting on Heroku (09/XX/2019)
 
