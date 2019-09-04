@@ -32,4 +32,4 @@ Users have a private dashboard of their product preferences
 ### 9. Search Products(09/XX/2019, X days)
 All users can search for products based on product attributes (i.e. size, color, designer, etc.)
 
-10. Production README (09/XX/2019, X days)
+### 10. Production README (09/XX/2019, X days)
