@@ -57,7 +57,7 @@
 * `designer_id` references `designers`
 
 
-## rentals/shopping cart
+## shopping_cart
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
 |id    | integer | not null, primary key |
