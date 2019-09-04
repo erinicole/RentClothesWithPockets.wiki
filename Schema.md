@@ -62,7 +62,7 @@
 | ------------- |:-------------:| -----:|
 |id    | integer | not null, primary key |
 | `customer_id` | integer     |    not null|
-| `product_id` | array     |    not null|
+| `product_id` | number     |    not null|
 | `start_date` | date     |    not null|
 | `created_at` | datetime     |    not null |
 | `updated_at` | datetime     |    not null |
