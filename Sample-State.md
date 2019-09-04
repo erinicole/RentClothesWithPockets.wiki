@@ -39,7 +39,7 @@
         length: midi,
       },
     },
-    rentals/shopping_cart: {
+    rentalsShoppingCart: {
       1: {
         id: 1,
         customer_id: 1,
