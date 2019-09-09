@@ -8,23 +8,17 @@
 | `email` | string     |    not null, indexed, unique |
 | `password_digest` | string    |    not null |
 | `session_token` | string      |    not null, indexed, unique |
-| `first name` | string      |     |
-| `last name` | string      |     |
+| `first_name` | string      |     |
+| `last_name` | string      |     |
 | `birthday` | date      |  not null   |
-| `zip code`| integer      |     |
-| `phone number` | integer      |     |
+| `zip_code`| integer      |     |
+| `phone_number` | integer      |     |
 | `height` | string      |     |
 | `weight` | integer      |     |
-| `bust size` | string      |     |
-| `body type` | string      |     |
-| `primary dress size` | integer      |     |
-| `backup dress size` | integer      |     |
-| `typical jean size` | integer      |     |
-| `bust` | string      |     |
-| `hips` | string      |     |
-| `torso` | string      |     |
-| `ribcage` | string      |     |
-| `height` | string      |     |
+| `bust_size` | string      |     |
+| `body_type` | string      |     |
+| `jean_size` | integer      |     |
+| `dress_size` | integer      |     |
 | `created_at` | datetime     |    not null |
 | `updated_at` | datetime     |    not null |
   * index on `email, unique: true`
