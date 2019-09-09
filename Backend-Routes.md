@@ -14,24 +14,25 @@
 + `DELETE /api/session` - log out
 
 ### `products`
-+ `GET /api/clothing` - returns all clothing products 
++ `GET /api/products` - returns all clothing products 
 
 ### `reviews`
-+ `GET /api/user/reviews` - returns relevant reviews (filtered by `data`/`params`)
-+ `GET /api/user/reviews/id` - returns a review
-+ `POST /api/user/reviews` - creates a review
-+ `PATCH /api/user/reviews/id` - edit a review
-+ `DELETE /api/reviews/id` - remove a review
++ `GET /api/reviews` - returns relevant reviews (filtered by `data`/`params`)
++ `POST /api/reviews` - creates a review
++ `PATCH /api/reviews/:id` - edit a review
++ `DELETE /api/reviews/:id` - remove a review
 
-### `wishlist`
-+ `GET /api/user/lists` - returns relevant lists (filtered by `data`/`params`)
-+ `GET /api/user/list/id` - returns a list
-+ `POST /api/user/list` - creates a list
-+ `PATCH /api/user/list/id` - edit a list
-+ `DELETE /api/list/:id` - remove a list
+### `shortlist`
++ `GET /api/shortlists` - returns relevant lists (filtered by `data`/`params`)
++ `GET /api/shortlists/:id` - returns a list
++ `POST /api/shortlists` - creates a list
++ `PATCH /api/shortlists/:id` - edit a list
++ `DELETE /api/shortlists/:id` - remove a list
 
-### `likes`
-+ `POST /api/clothing/product_id/likes` - like an item
-+ `DELETE /api/chirps/product_id/likes` - unlike a chirp
+### `shortlist_items`
++ `GET /api/shortlists/:shortlist_id/shortlist_items` - returns relevant lists (filtered by `data`/`params`)
++ `POST /api/shortlist_items` - creates a list
++ `DELETE /api/shortlist_items/:id` - remove a list
+
 
 Note: likes does not include a `GET` route because we will have these routes render the inside of the products?
