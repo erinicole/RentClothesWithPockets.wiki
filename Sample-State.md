@@ -26,8 +26,7 @@
         title: "little blue dress",
         designer_id: 78,
         description: "move over black dress there's a new lbd in town"
-        image: www.url.here,
-        category: [party,  work],
+        category_id: integer,
         season: year-round,
         occasion: [date, wedding],
         price: 30,
