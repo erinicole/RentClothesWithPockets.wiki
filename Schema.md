@@ -36,7 +36,7 @@
 ## `products`
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
-|id    | integer | not null, primary key |
+| `id`    | integer | not null, primary key |
 | `title` | string     |    not null|
 | `designer_id` | integer      |  not null   |
 | `description` | string     |    not null|
@@ -58,7 +58,7 @@
 ## `category`
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
-|id    | integer | not null, primary key |
+| `id`    | integer | not null, primary key |
 | `category` | string     |    not null|
 | `created_at` | datetime     |    not null |
 | `updated_at` | datetime     |    not null |
@@ -67,7 +67,7 @@
 ## `items`
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
-|id    | integer | not null, primary key |
+| `id`    | integer | not null, primary key |
 | `size` | integer     |    not null|
 | `qty` | integer     |    not null|
 | `product_id` | integer     |    not null|
@@ -79,7 +79,7 @@
 ## `shopping_cart`
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
-|id    | integer | not null, primary key |
+| `id`    | integer | not null, primary key |
 | `customer_id` | integer     |    not null|
 | `product_id` | number     |    not null|
 | `start_date` | date     |    not null|
@@ -91,7 +91,7 @@
 ## `reviews`
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
-|id    | integer | not null, primary key |
+| `id`    | integer | not null, primary key |
 | `customer_id` | integer     |    not null|
 | `product_id` | integer     |    not null|
 | `body` | string     |    not null|
@@ -103,7 +103,7 @@
 ## `likes`
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
-|`id`    | integer | not null, primary key |
+| `id`    | integer | not null, primary key |
 | `customer_id` | integer     |    not null|
 | `product_id` | integer     |    not null|
 | `created_at` | datetime     |    not null |
@@ -114,7 +114,7 @@
 ## `designers`
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
-|`id`    | integer | not null, primary key |
+| `id`    | integer | not null, primary key |
 | `designer_name` | string     |    not null|
 | `created_at` | datetime     |    not null |
 | `updated_at` | datetime     |    not null |
