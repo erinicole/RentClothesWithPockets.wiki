@@ -47,7 +47,7 @@
     },
     items: {
       1: {
-        id: 2,
+        id: 1,
         size: 1,
         qty: 10,
         product_id: 1,
@@ -70,13 +70,13 @@
         id: 1,
         customerId: 1,
         productId: 21,
-        startDate: 09/15/2019"
+        startDate: "09/15/2019"
       },
       2: {
         id: 2,
         customerId: 1,
         productId: 46,
-        startDate: 09/15/2019"
+        startDate: "09/15/2019"
       }
     },
     reviews: {
