@@ -1,6 +1,6 @@
 # Database Schema
 
-## customers
+## `customers`
 
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
@@ -29,11 +29,11 @@
 | `updated_at` | datetime     |    not null |
   * index on `email, unique: true`
   * index on `session_token, unique: true`
-  * index on `phone number, unique: true`
 
 
 
-## products
+
+## `products`
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
 |id    | integer | not null, primary key |
@@ -50,12 +50,12 @@
 | `body type` | string      |  not null   |
 | `sleeves` | string      |  not null   |
 | `length` | string      |    |
-| created_at | datetime     |    not null |
-| updated_at | datetime     |    not null |
+| `created_at` | datetime     |    not null |
+| `updated_at` | datetime     |    not null |
 * index on `title, unique: true`
 * `designer_id` references `designers`
 
-## category
+## `category`
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
 |id    | integer | not null, primary key |
@@ -64,7 +64,7 @@
 | `updated_at` | datetime     |    not null |
 
 
-## items
+## `items`
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
 |id    | integer | not null, primary key |
@@ -76,7 +76,7 @@
 * `product_id` references `products`
 
 
-## shopping_cart
+## `shopping_cart`
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
 |id    | integer | not null, primary key |
@@ -88,33 +88,33 @@
 * `customer_id` references `customers`
 * `product_id` references `products`
 
-## reviews
+## `reviews`
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
 |id    | integer | not null, primary key |
-| customer_id | integer     |    not null|
-| product_id | integer     |    not null|
-| body | string     |    not null|
-| created_at | datetime     |    not null |
-| updated_at | datetime     |    not null |
+| `customer_id` | integer     |    not null|
+| `product_id` | integer     |    not null|
+| `body` | string     |    not null|
+| `created_at` | datetime     |    not null |
+| `updated_at` | datetime     |    not null |
 * `customer_id` references `customers`
 * `product_id` references `products`
 
-## likes
+## `likes`
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
-|id    | integer | not null, primary key |
-| customer_id | integer     |    not null|
-| product_id | integer     |    not null|
-| created_at | datetime     |    not null |
-| updated_at | datetime     |    not null |
+|`id`    | integer | not null, primary key |
+| `customer_id` | integer     |    not null|
+| `product_id` | integer     |    not null|
+| `created_at` | datetime     |    not null |
+| `updated_at` | datetime     |    not null |
 * `customer_id` references `customers`
 * `product_id` references `reviews`
 
-## designers
+## `designers`
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
-|id    | integer | not null, primary key |
-| designer_name | string     |    not null|
-| created_at | datetime     |    not null |
-| updated_at | datetime     |    not null |
+|`id`    | integer | not null, primary key |
+| `designer_name` | string     |    not null|
+| `created_at` | datetime     |    not null |
+| `updated_at` | datetime     |    not null |
