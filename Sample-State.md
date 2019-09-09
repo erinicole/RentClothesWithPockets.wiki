@@ -25,8 +25,9 @@
         id: 1,
         title: "little blue dress",
         designer_id: 78,
-        description: "move over black dress there's a new lbd in town"
-        category_id: integer,
+        description: "move over black dress there's a new lbd in town",
+        imageUrl: 'www.runway.dress1'
+        category_id: [1,2],
         season: year-round,
         occasion: [date, wedding],
         price: 30,
@@ -36,6 +37,20 @@
         body-type: [round, tall, etc],
         sleeves: none,
         length: midi,
+      },
+    },
+    category: {
+      1: {
+        id: 1,
+        category: "dress'
+      },
+    },
+    items: {
+      1: {
+        id: 1,
+        size: [1,2,4,6,8,10],
+        qty: 10,
+        product_id: 1,
       },
     },
     rentalsShoppingCart: {
@@ -80,6 +95,20 @@
         productId: 90,
       },
     }
+    wishlist: {
+      1: {
+        title: 'Work'
+        id: 1,
+        product_id: 3
+        customerId: 1,
+      },
+      2: {
+        title: 'Summer'
+        id: 1,
+        product_id: 3
+        customerId: 1,
+        },
+      }
     designers: {
       20: {
         designer_name: "J Crew"
@@ -96,7 +125,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    reviewForm: ["Review body cannot be blank"],
   },
   session: { currentUserId: 25 }
 }
