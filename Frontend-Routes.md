@@ -9,19 +9,16 @@ The following routes, defined in `App`, will render components between `NavBar` 
 
 + `/`
   + `Splash`
+  + `ShoppingCart`
 + `/login`
   + `SessionForm`
 + `/signup`
   + `SessionForm`
 + `/products`
-  + `Clothing`
-    + `Dresses`
-    + `Tops`
-    + `Bottoms`
-    + `Jumpsuits and Rompers`
-+ `/shop/designer/itemname`
-+ `/ShoppingCart`
+    + `ProductItem`
+    + `Filter`
++ `/products/:productId`
+    + `ProductShow`
+    + `ReviewIndex`
 + `/users/:userId`
-  + `ProfileComponent`
-  + `ReviewIndex`
-    + `ReviewIndexItem`
+  + `Profile`
