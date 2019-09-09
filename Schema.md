@@ -40,7 +40,7 @@
 | `title` | string     |    not null|
 | `designer_id` | integer      |  not null   |
 | `description` | string     |    not null|
-| `category` | category_id     |    not null|
+| `category-id` | integer     |    not null|
 | `season` | string      |  not null   |
 | `occasion` | string      |  not null   |
 | `price` | integer      |  not null   |
@@ -55,11 +55,11 @@
 * index on `title, unique: true`
 * `designer_id` references `designers`
 
-## `category`
+## `categories`
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
 | `id`    | integer | not null, primary key |
-| `category` | string     |    not null|
+| `name` | string     |    not null|
 | `created_at` | datetime     |    not null |
 | `updated_at` | datetime     |    not null |
 
