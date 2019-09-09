@@ -8,8 +8,6 @@
         firstName: "Maya",
         lastName: "Freeman"
         birthday: "09/05/1980"
-        reviewIds: [3, 8],
-        likesIds: [5,6,7]
       },
       2: {
         id: 2,
