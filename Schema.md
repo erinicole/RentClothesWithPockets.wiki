@@ -40,14 +40,14 @@
 | `title` | string     |    not null|
 | `designer_id` | integer      |  not null   |
 | `description` | string     |    not null|
-| `category-id` | integer     |    not null|
+| `category_id` | integer     |    not null|
 | `season` | string      |  not null   |
 | `occasion` | string      |  not null   |
 | `price` | integer      |  not null   |
 | `color`| string      | not null    |
 | `formality` | string      |  not null   |
 | `weather` | string      |   not null  |
-| `body type` | string      |  not null   |
+| `body_type` | string      |  not null   |
 | `sleeves` | string      |  not null   |
 | `length` | string      |    |
 | `created_at` | datetime     |    not null |
