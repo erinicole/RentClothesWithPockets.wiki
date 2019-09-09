@@ -69,7 +69,13 @@
       1: {
         id: 1,
         customerId: 1,
-        productId: [21,33,46],
+        productId: 21,
+        startDate: 09/15/2019"
+      },
+      2: {
+        id: 2,
+        customerId: 1,
+        productId: 46,
         startDate: 09/15/2019"
       }
     },
