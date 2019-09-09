@@ -26,7 +26,7 @@
         title: "little blue dress",
         designerId: 78,
         description: "move over black dress there's a new lbd in town",
-        imageUrl: 'www.runway.dress1'
+        imageUrl: "www.runway.dress"
         categoryId: [1,2],
         season: year-round,
         occasion: [date, wedding],
@@ -42,16 +42,28 @@
     category: {
       1: {
         id: 1,
-        category: "dress'
+        category: "dress"
       },
     },
     items: {
       1: {
-        id: 1,
-        size: [1,2,4,6,8,10],
+        id: 2,
+        size: 1,
         qty: 10,
         product_id: 1,
       },
+      2: {
+        id: 2,
+        size: 14,
+        qty: 10,
+        product_id: 1,
+      },
+      2: {
+        id: 3,
+        size: 6,
+        qty: 10,
+        product_id: 2,
+      }
     },
     rentalsShoppingCart: {
       1: {
