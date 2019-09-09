@@ -40,8 +40,7 @@
 | `title` | string     |    not null|
 | `designer_id` | integer      |  not null   |
 | `description` | string     |    not null|
-| `image` | image     |    not null|
-| `category` | string     |    not null|
+| `category` | category_id     |    not null|
 | `season` | string      |  not null   |
 | `occasion` | string      |  not null   |
 | `price` | integer      |  not null   |
@@ -55,6 +54,26 @@
 | updated_at | datetime     |    not null |
 * index on `title, unique: true`
 * `designer_id` references `designers`
+
+## category
+|column name	| data type     | details  |
+| ------------- |:-------------:| -----:|
+|id    | integer | not null, primary key |
+| `category` | string     |    not null|
+| `created_at` | datetime     |    not null |
+| `updated_at` | datetime     |    not null |
+
+
+## items
+|column name	| data type     | details  |
+| ------------- |:-------------:| -----:|
+|id    | integer | not null, primary key |
+| `size` | integer     |    not null|
+| `qty` | integer     |    not null|
+| `product_id` | integer     |    not null|
+| `created_at` | datetime     |    not null |
+| `updated_at` | datetime     |    not null |
+* `product_id` references `products`
 
 
 ## shopping_cart
