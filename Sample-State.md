@@ -15,7 +15,6 @@
         firstName: "Toyin",
         lastName: "Adeyemi"
         birthday: "04/19/1970"
-        reviewIds: [2, 4],
       }
     },
     products: {
