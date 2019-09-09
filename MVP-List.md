@@ -23,13 +23,17 @@ RenameRunway, a Rent the Runway clone, is a e-commerce application that allows u
 * Logged in users who have previously rented an item can delete reviews
 * Everyone can see reviews
 
-### 6. Likes(09/XX/2019, 1 days)
+### 6. WishList (09/XX/2019, 2 days)
 * Logged in users can create lists of items they want
-* Logged in users can add or delete itms from the lists of items
-* Logged in users can delete the list of items
-* Logged in users can see the list of items
+* Logged in users can delete lists of items they want
+* Logged in users can add item to list 
+* Logged in users can delete item from list 
 
-### 7. Dashboard and Profile (09/XX/2019, .5 days)
+### 7. Likes(09/XX/2019, 1 days)
+* Logged in users can like products
+* Logged in users can unlike products
+
+### 8. Dashboard and Profile (09/XX/2019, .5 days)
 * Users have a private dashboard of their product preferences (a form)
 
 ### 9. Search Products(09/XX/2019, 2 days)
