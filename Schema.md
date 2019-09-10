@@ -101,6 +101,7 @@
 | `id`    | integer | not null, primary key |
 | `customer_id` | integer     |    not null, indexed|
 | `shortlist_items_id` | integer     |    not null, indexed|
+| `title`    | string | not null |
 | `created_at` | datetime     |    not null |
 | `updated_at` | datetime     |    not null |
 * `customer_id` references `customers`
