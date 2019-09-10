@@ -71,7 +71,7 @@
 * `product_id` references `products`
 
 
-## `shopping_cart`
+## `shopping_carts`
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
 | `id`    | integer | not null, primary key |
@@ -95,16 +95,27 @@
 * `customer_id` references `customers`
 * `product_id` references `products`
 
-## `likes`
+## `shortlists`
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
 | `id`    | integer | not null, primary key |
 | `customer_id` | integer     |    not null, indexed|
-| `product_id` | integer     |    not null, indexed|
+| `shortlist_items_id` | integer     |    not null, indexed|
 | `created_at` | datetime     |    not null |
 | `updated_at` | datetime     |    not null |
 * `customer_id` references `customers`
-* `product_id` references `reviews`
+* `shortlist_items_id` references `shortlist_items`
+
+## `shortlist_items`
+|column name	| data type     | details  |
+| ------------- |:-------------:| -----:|
+| `id`    | integer | not null, primary key |
+| `shortlist_id` | integer     |    not null, indexed|
+| `product_id` | integer     |    not null, indexed|
+| `created_at` | datetime     |    not null |
+| `updated_at` | datetime     |    not null |
+* `shortlist_id` references `shortlists`
+* `product_id` references `products`
 
 ## `designers`
 |column name	| data type     | details  |
