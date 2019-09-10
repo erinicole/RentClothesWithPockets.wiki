@@ -17,9 +17,6 @@
 + `GET /api/products` - returns all clothing products
 + `GET /api/products/:id` - returns one item of clothing 
 
-### `designers`
-+ `GET /api/products` - returns all clothing products from this one designer
-
 ### `reviews`
 + `GET /api/reviews` - returns relevant reviews (filtered by `data`/`params`)
 + `POST /api/reviews` - creates a review
