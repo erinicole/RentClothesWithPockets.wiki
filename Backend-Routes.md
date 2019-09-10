@@ -14,7 +14,11 @@
 + `DELETE /api/session` - log out
 
 ### `products`
-+ `GET /api/products` - returns all clothing products 
++ `GET /api/products` - returns all clothing products
++ `GET /api/products/:id` - returns one item of clothing 
+
+### `designers`
++ `GET /api/products` - returns all clothing products from this one designer
 
 ### `reviews`
 + `GET /api/reviews` - returns relevant reviews (filtered by `data`/`params`)
@@ -34,5 +38,3 @@
 + `POST /api/shortlist_items` - creates a list
 + `DELETE /api/shortlist_items/:id` - remove a list
 
-
-Note: likes does not include a `GET` route because we will have these routes render the inside of the products?
