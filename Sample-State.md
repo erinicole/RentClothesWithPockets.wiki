@@ -6,8 +6,8 @@
         id: 1,
         email: "maya@aa.io",
         firstName: "Maya",
-        password_digest: 123456,
-        session_token: 123456,
+        passwordDigest: 123456,
+        sessionToken: 123456,
         lastName: "Freeman",
         birthday: "09/05/1980",
         createdAt: 9/9/9,
@@ -16,12 +16,12 @@
       2: {
         id: 2,
         email: "toyin@aa.io",
-        password_digest: 123456,
-        session_token: 123456,
+        passwordDigest: 123456,
+        sessionToken: 123456,
         firstName: "Toyin",
         lastName: "Adeyemi"
         birthday: "04/19/1970",
-        zip_code: 94541,
+        zipCode: 94541,
         phone_number: 2096785555,
         height: '5 6',
         weight: 140,
@@ -64,7 +64,7 @@
     items: {
       1: {
         id: 1,
-        product_id: 56,
+        productId: 56,
         size: 8,
         qty: 10,
         createdAt: 9/9/9,
@@ -72,7 +72,7 @@
       },
       2: {
         id: 2,
-        product_id: 56,
+        productId: 56,
         size: 0,
         qty: 10,
         createdAt: 9/9/9,
@@ -80,7 +80,7 @@
       },
       3: {
         id: 3,
-        product_id: 19,
+        productId: 19,
         size: 4,
         qty: 6,
         createdAt: 9/9/9,
