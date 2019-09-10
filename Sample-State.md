@@ -22,7 +22,7 @@
         lastName: "Adeyemi"
         birthday: "04/19/1970",
         zipCode: 94541,
-        phone_number: 2096785555,
+        phoneNumber: 2096785555,
         height: '5 6',
         weight: 140,
         bustSize: '45B',
