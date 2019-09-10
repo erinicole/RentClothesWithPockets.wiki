@@ -6,15 +6,31 @@
         id: 1,
         email: "maya@aa.io",
         firstName: "Maya",
-        lastName: "Freeman"
-        birthday: "09/05/1980"
+        password_digest: 123456,
+        session_token: 123456,
+        lastName: "Freeman",
+        birthday: "09/05/1980",
+        createdAt: 9/9/9,
+        updatedAt: 10/10/10 
       },
       2: {
         id: 2,
-        username: "toyin@aa.io",
+        email: "toyin@aa.io",
+        password_digest: 123456,
+        session_token: 123456,
         firstName: "Toyin",
         lastName: "Adeyemi"
-        birthday: "04/19/1970"
+        birthday: "04/19/1970",
+        zip_code: 94541,
+        phone_number: 2096785555,
+        height: '5 6',
+        weight: 140,
+        bustSize: '45B',
+        bodyType: 'Apple',
+        jeanSize: 28,
+        dressSize: 6
+        createdAt: 9/9/9,
+        updatedAt: 10/10/10 
       }
     },
     products: {
@@ -22,116 +38,152 @@
         id: 1,
         title: "little blue dress",
         designerId: 78,
+        category_id: 4,
         description: "move over black dress there's a new lbd in town",
-        imageUrl: "www.runway.dress"
-        categoryId: [1,2],
-        season: year-round,
-        occasion: [date, wedding],
+        season: 'year-round',
+        occasion: [date, wedding],??? array
         price: 30,
-        color: blue,
-        formality: formal,
-        weather: warm,
-        bodyType: [round, tall, etc],
-        sleeves: none,
-        length: midi,
+        color: 'blue',
+        formality: 'formal',?? array?
+        weather: 'warm',
+        bodyType: [round, tall, etc], ??? array?
+        sleeves: 'none',
+        length: 'midi',
+        createdAt: 9/9/9,
+        updatedAt: 10/10/10 
       },
     },
-    category: {
+    categories: {
       1: {
         id: 1,
-        category: "dress"
+        name: "dress"
+        createdAt: 9/9/9,
+        updatedAt: 10/10/10 
       },
     },
     items: {
       1: {
         id: 1,
-        size: 1,
+        product_id: 56,
+        size: 8,
         qty: 10,
-        product_id: 1,
+        createdAt: 9/9/9,
+        updatedAt: 10/10/10 
       },
       2: {
         id: 2,
-        size: 14,
+        product_id: 56,
+        size: 0,
         qty: 10,
-        product_id: 1,
+        createdAt: 9/9/9,
+        updatedAt: 10/10/10 
       },
-      2: {
+      3: {
         id: 3,
-        size: 6,
-        qty: 10,
-        product_id: 2,
+        product_id: 19,
+        size: 4,
+        qty: 6,
+        createdAt: 9/9/9,
+        updatedAt: 10/10/10 
       }
     },
-    rentalsShoppingCart: {
+    ShoppingCart: {
       1: {
         id: 1,
         customerId: 1,
         productId: 21,
-        startDate: "09/15/2019"
+        startDate: "09/15/2019",
+        createdAt: 9/9/9,
+        updatedAt: 10/10/10 
       },
       2: {
         id: 2,
         customerId: 1,
         productId: 46,
-        startDate: "09/15/2019"
+        startDate: "09/15/2019",
+        createdAt: 9/9/9,
+        updatedAt: 10/10/10 
       }
     },
     reviews: {
       1: {
         id: 1,
-        productId: 77
-        body: "love this off the shoulder evening gown",
         customerId: 1,
+        productId: 77,
+        body: "love this off the shoulder evening gown",
+        createdAt: 9/9/9,
+        updatedAt: 10/10/10 
       },
       2: {
-        id: 1,
-        productId: 77,
-        body: "jumpsuits are  in",
+        id: 2,
         customerId: 1,
+        productId: 40,
+        body: "jumpsuits are in",
+        createdAt: 9/9/9,
+        updatedAt: 10/10/10 
       },
       3: {
         id: 3,
+        customerId: 2,
         productId: 77,
         body: "the color was different than online but still  nice",
-        customerId:2,
+        createdAt: 9/9/9,
+        updatedAt: 10/10/10 
       }
     },
-    productLikes: {
-      7: {
-        customerId: 1,
-        productId: 77,
-      },
-      8: {
-        customerId: 1,
-        productId:58,
-      },
-      9: {
-        customerId: 2,
-        productId: 90,
-      },
-    }
-    wishlist: {
+    shortlists: {
       1: {
-        title: 'Work'
         id: 1,
-        productId: 3
         customerId: 1,
+        shortlistItemId: 3,
+        title: 'Work',
+        createdAt: 9/9/9,
+        updatedAt: 10/10/10 
       },
       2: {
-        title: 'Summer'
         id: 1,
-        productId: 3
         customerId: 1,
+        shortlistItemId: 4
+        title: 'Summer',
+        createdAt: 9/9/9,
+        updatedAt: 10/10/10 
         },
-      }
+      },
+    shortlistItems: {
+      7: {
+        id: 7,
+        shortlistId: 1,
+        productId: 77,
+        createdAt: 9/9/9,
+        updatedAt: 10/10/10 
+      },
+      8: {
+        id: 8,
+        shortlistId: 1,
+        productId:58,
+        createdAt: 9/9/9,
+        updatedAt: 10/10/10 
+      },
+      9: {
+        id: 9,
+        shortlistId:2,
+        productId: 90,
+        createdAt: 9/9/9,
+        updatedAt: 10/10/10 
+      },
+    },
     designers: {
       20: {
-        designerName: "J Crew"
+        id: 20,
+        designerName: "J Crew",
+        createdAt: 9/9/9,
+        updatedAt: 10/10/10 
       },
       21: {
-        designerName: "Isiko Wear"
-      },
-        designerName: "Ted Baker"
+        id: 21,
+        designerName: "Isiko Wear",
+        createdAt: 9/9/9,
+        updatedAt: 10/10/10 
       },
     }
   },
