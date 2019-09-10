@@ -41,12 +41,12 @@
         category_id: 4,
         description: "move over black dress there's a new lbd in town",
         season: 'year-round',
-        occasion: [date, wedding],??? array
+        occasion: [date, wedding],
         price: 30,
         color: 'blue',
-        formality: 'formal',?? array?
+        formality: 'formal',
         weather: 'warm',
-        bodyType: [round, tall, etc], ??? array?
+        bodyType: [round, tall, apple],
         sleeves: 'none',
         length: 'midi',
         createdAt: 9/9/9,
