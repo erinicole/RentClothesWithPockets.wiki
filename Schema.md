@@ -99,8 +99,8 @@
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
 | `id`    | integer | not null, primary key |
-| `customer_id` | integer     |    not null|
-| `product_id` | integer     |    not null|
+| `customer_id` | integer     |    not null, indexed|
+| `product_id` | integer     |    not null, indexed|
 | `created_at` | datetime     |    not null |
 | `updated_at` | datetime     |    not null |
 * `customer_id` references `customers`
