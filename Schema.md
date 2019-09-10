@@ -4,7 +4,7 @@
 
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
-|`id`    | integer | not null, primary key |
+| `id`    | integer | not null, primary key |
 | `email` | string     |    not null, indexed, unique |
 | `password_digest` | string    |    not null |
 | `session_token` | string      |    not null, indexed, unique |
@@ -31,10 +31,10 @@
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
 | `id`    | integer | not null, primary key |
-| `title` | string     |    not null|
-| `designer_id` | integer      |  not null   |
+| `title` | string     |    not null, indexed, unique|
+| `designer_id` | integer      |  not null, indexed   |
+| `category_id` | integer     |    not null, indexed|
 | `description` | string     |    not null|
-| `category_id` | integer     |    not null|
 | `season` | string      |  not null   |
 | `occasion` | string      |  not null   |
 | `price` | integer      |  not null   |
@@ -48,6 +48,7 @@
 | `updated_at` | datetime     |    not null |
 * index on `title, unique: true`
 * `designer_id` references `designers`
+* `category_id` references `categories`
 
 ## `categories`
 |column name	| data type     | details  |
@@ -62,9 +63,9 @@
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
 | `id`    | integer | not null, primary key |
+| `product_id` | integer     |    not null, indexed|
 | `size` | integer     |    not null|
 | `qty` | integer     |    not null|
-| `product_id` | integer     |    not null|
 | `created_at` | datetime     |    not null |
 | `updated_at` | datetime     |    not null |
 * `product_id` references `products`
@@ -74,8 +75,8 @@
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
 | `id`    | integer | not null, primary key |
-| `customer_id` | integer     |    not null|
-| `product_id` | number     |    not null|
+| `customer_id` | integer     |    not null, indexed|
+| `product_id` | number     |    not null, indexed|
 | `start_date` | date     |    not null|
 | `created_at` | datetime     |    not null |
 | `updated_at` | datetime     |    not null |
@@ -86,8 +87,8 @@
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
 | `id`    | integer | not null, primary key |
-| `customer_id` | integer     |    not null|
-| `product_id` | integer     |    not null|
+| `customer_id` | integer     |    not null, indexed|
+| `product_id` | integer     |    not null, indexed|
 | `body` | string     |    not null|
 | `created_at` | datetime     |    not null |
 | `updated_at` | datetime     |    not null |
