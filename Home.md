@@ -1,4 +1,4 @@
-Welcome to the RenameRunway wiki!
+Welcome to the Rent Clothes with Pockets wiki!
 
 # Rent Clothes with Pockets Design Documents
 
