@@ -1,8 +1,8 @@
 Welcome to the RenameRunway wiki!
 
-# Rename Design Documents
+# Rent Clothes with Pockets Design Documents
 
-Rename Live (Link later)
+[Rent Clothes with Pockets Live Site](https://rentclotheswithpockets.herokuapp.com/)
 
   * [MVP list](https://github.com/erinicole/RenameRunway/wiki/MVP-List)
   * [Schema](https://github.com/erinicole/RenameRunway/wiki/Schema)
