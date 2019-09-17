@@ -1,6 +1,6 @@
 # Database Schema
 
-## `customers`
+## `users`
 
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
@@ -34,7 +34,9 @@
 | `title` | string     |    not null, indexed, unique|
 | `designer_id` | integer      |  not null, indexed   |
 | `category_id` | integer     |    not null, indexed|
-| `description` | string     |    not null|
+| `stylist_notes` | string     |    not null|
+| `product_details` | string     |    not null|
+| `style_and_fit` | string     |    not null|
 | `season` | string      |  not null   |
 | `occasion` | string      |  not null   |
 | `price` | integer      |  not null   |
