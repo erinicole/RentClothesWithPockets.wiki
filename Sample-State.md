@@ -41,7 +41,7 @@
         category_id: 4,
         stylist_notes: ‘A textured wool-blend trench coat featuring a notched collar...',
         product_details: ‘60% rayon, 40% wool. Hand wash cold...',
-        style_and_fit:‘Model is 5 ft 9 in and wearing a Small’, 
+        style_and_fit:‘Model is 5 ft 9 inches and wearing a Small’, 
         season: 'year-round',
         occasion: [date, wedding],
         price: 30,
