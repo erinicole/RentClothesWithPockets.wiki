@@ -77,36 +77,36 @@
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
 | `id`    | integer | not null, primary key |
-| `customer_id` | integer     |    not null, indexed|
+| `user_id` | integer     |    not null, indexed|
 | `product_id` | number     |    not null, indexed|
 | `start_date` | date     |    not null|
 | `created_at` | datetime     |    not null |
 | `updated_at` | datetime     |    not null |
-* `customer_id` references `customers`
+* `user_id` references `customers`
 * `product_id` references `products`
 
 ## `reviews`
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
 | `id`    | integer | not null, primary key |
-| `customer_id` | integer     |    not null, indexed|
+| `user_id` | integer     |    not null, indexed|
 | `product_id` | integer     |    not null, indexed|
 | `body` | string     |    not null|
 | `created_at` | datetime     |    not null |
 | `updated_at` | datetime     |    not null |
-* `customer_id` references `customers`
+* `user_id` references `customers`
 * `product_id` references `products`
 
 ## `shortlists`
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
 | `id`    | integer | not null, primary key |
-| `customer_id` | integer     |    not null, indexed|
+| `user_id` | integer     |    not null, indexed|
 | `shortlist_item_id` | integer     |    not null, indexed|
 | `title`    | string | not null |
 | `created_at` | datetime     |    not null |
 | `updated_at` | datetime     |    not null |
-* `customer_id` references `customers`
+* `user_id` references `customers`
 * `shortlist_items_id` references `shortlist_items`
 
 ## `shortlist_items`
