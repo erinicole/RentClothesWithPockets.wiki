@@ -82,7 +82,7 @@
 | `start_date` | date     |    not null|
 | `created_at` | datetime     |    not null |
 | `updated_at` | datetime     |    not null |
-* `user_id` references `customers`
+* `user_id` references `users`
 * `product_id` references `products`
 
 ## `reviews`
@@ -94,7 +94,7 @@
 | `body` | string     |    not null|
 | `created_at` | datetime     |    not null |
 | `updated_at` | datetime     |    not null |
-* `user_id` references `customers`
+* `user_id` references `users`
 * `product_id` references `products`
 
 ## `shortlists`
@@ -106,7 +106,7 @@
 | `title`    | string | not null |
 | `created_at` | datetime     |    not null |
 | `updated_at` | datetime     |    not null |
-* `user_id` references `customers`
+* `user_id` references `users`
 * `shortlist_items_id` references `shortlist_items`
 
 ## `shortlist_items`
