@@ -65,7 +65,7 @@
 |column name	| data type     | details  |
 | ------------- |:-------------:| -----:|
 | `id`    | integer | not null, primary key |
-| `product_id` | integer     |    not null, indexed|
+| `item_id` | integer     |    not null, indexed|
 | `size` | integer     |    not null|
 | `qty` | integer     |    not null|
 | `created_at` | datetime     |    not null |
